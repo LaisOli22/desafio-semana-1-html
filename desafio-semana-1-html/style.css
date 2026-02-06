@@ -57,7 +57,12 @@ body {
     gap: var(--spacing-md);
 }
 
-.articles__button{
+.articles__container img{
+    width: 200px;
+    height: 150px;
+}
+
+.articles__button-read{
     background-color: var(--red);
     color:var(--white);
     padding: 5px 10px;
@@ -66,8 +71,31 @@ body {
     margin-top: 10px;
 }
 
-.articles__button:hover{
+.articles__button-read:hover{
     background-color:#802629
+}
+
+.article__container{
+    display: flex;
+    flex-direction: column;
+    justify-content: top;
+    align-items: center;
+    width: 400px;
+}
+
+.articles__container figure{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+.categories{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    margin-right: var(--spacing-xl);
 }
 
 .comments{
@@ -149,14 +177,14 @@ body {
     justify-content: space-between;;
 }
 
-#view__button{
+#articles__button-view{
     border: none;
     background-color: var(--white);
     color: var(--primary-text);
     font-weight: 600;
 }
 
-#view__button:hover{
+#articles__button-view:hover{
     cursor: pointer;
     color:var(--red);
 }
@@ -166,4 +194,6 @@ body {
     height: 100px;
     
 }
+
+
 
